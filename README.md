@@ -1,25 +1,20 @@
 # DevFinder - GitHub Profile Explorer
 
-A GitHub profile explorer built with React. Type any GitHub username and get
-their profile, stats, top languages and a filterable, sortable repository
-list. Powered by the public [GitHub REST API](https://docs.github.com/rest),
-no API key needed.
+A GitHub profile explorer. Type any username to get their profile, stats, top languages and a filterable repository list, and compare two profiles side by side.
 
 **Live demo:** https://malakmo7amed309.github.io/github-explorer/
 
-## Features
+![Screenshot](docs/screenshot.png)
 
-- Compare two profiles side by side (repos, followers, stars, join year) with the leader highlighted
-- Shareable links: the URL keeps the user and the compared user (`?u=...&vs=...`) plus a copy-link button
-- Filter repos by language, copy a repo's clone URL
+## Features
 
 - Look up any public GitHub user by username
 - Profile card: avatar, name, bio, location, company, website and join date
 - Stats: public repos, followers, following and gists
-- Top languages bar computed from the user's own (non-fork) repos, with the
-  official GitHub language colors
-- Repository list with live text filter and sorting (recently updated, most
-  stars, most forks, name A-Z)
+- Top languages bar computed from the user's own (non-fork) repos, with the official GitHub language colors
+- Repository list with live text filter and sorting (recently updated, most stars, most forks, name A-Z), filter by language, and a copy button for the clone URL
+- Compare two profiles side by side (repos, followers, stars, join year) with the leader highlighted
+- Shareable links: the URL keeps the user and the compared user (`?u=...&vs=...`) plus a copy-link button
 - Search history saved as quick chips in `localStorage`
 - Friendly error states: unknown user, rate limit, offline
 - GitHub-dark theme, fully responsive
@@ -31,16 +26,6 @@ no API key needed.
 - GitHub REST API (`/users/{name}` and `/users/{name}/repos`)
 - `localStorage` for search history
 - Plain modern CSS (custom properties, grid, flexbox)
-
-## Screenshots
-
-| Profile + repos | Another user |
-| --- | --- |
-| ![Profile](docs/screenshot-home.png) | ![Search](docs/screenshot-search.png) |
-
-| Mobile |
-| --- |
-| ![Mobile](docs/screenshot-mobile.png) |
 
 ## Run locally
 
